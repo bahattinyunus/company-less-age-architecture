@@ -1,5 +1,8 @@
 # Şirketsiz Çağ Mimarisi (Company-less Age Architecture)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 > **"Yarı Göçebe, Tam Seyyah Bir İşbirliği Ağı ve Sistem Orkestrasyonu Manifestosu"**
 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](pyproject.toml)
